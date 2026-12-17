@@ -34,8 +34,8 @@ This repository contains my personal solutions to various LeetCode challenges, e
 
 | # | Problem | Difficulty | Topics | Solution |
 | :---: | :--- | :---: | :--- | :---: |
-| **0001** | **Two Sum** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Array` `Hash Table` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/0001-two-sum) |
-| **0002** | **Add Two Numbers** | <img src='https://img.shields.io/badge/-Medium-yellow'> | `Linked List` `Math` `Recursion` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/0002-add-two-numbers) |
+| **0001** | **Two Sum** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Array` `Hash Table` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/1-two-sum) |
+| **0002** | **Add Two Numbers** | <img src='https://img.shields.io/badge/-Medium-yellow'> | `Linked List` `Math` `Recursion` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/2-add-two-numbers) |
 | **0009** | **Palindrome Number** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Math` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/0009-palindrome-number) |
 | **0011** | **Container With Most Water** | <img src='https://img.shields.io/badge/-Medium-yellow'> | `Array` `Two Pointers` `Greedy` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/11-container-with-most-water) |
 | **0019** | **Remove Nth Node From End Of List** | <img src='https://img.shields.io/badge/-Medium-yellow'> | `Linked List` `Two Pointers` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/0019-remove-nth-node-from-end-of-list) |
@@ -53,6 +53,7 @@ This repository contains my personal solutions to various LeetCode challenges, e
 | **0094** | **Binary Tree Inorder Traversal** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Stack` `Tree` `Depth-First Search` `Binary Tree` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/94-binary-tree-inorder-traversal) |
 | **0100** | **Same Tree** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Tree` `Depth-First Search` `Breadth-First Search` `Binary Tree` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/0100-same-tree) |
 | **0141** | **Linked List Cycle** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Hash Table` `Linked List` `Two Pointers` `Floyd's Cycle Finding Algorithm` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/141-linked-list-cycle) |
+| **0144** | **Binary Tree Preorder Traversal** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Stack` `Tree` `Depth-First Search` `Binary Tree` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/144-binary-tree-preorder-traversal) |
 | **0160** | **Intersection Of Two Linked Lists** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Hash Table` `Linked List` `Two Pointers` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/0160-intersection-of-two-linked-lists) |
 | **0169** | **Majority Element** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Array` `Hash Table` `Divide and Conquer` `Sorting` `Counting` `Boyer–Moore Majority Vote Algorithm` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/169-majority-element) |
 | **0175** | **Combine Two Tables** | <img src='https://img.shields.io/badge/-Easy-brightgreen'> | `Database` | [💻 Code](https://github.com/aranya-code/LeetCode-ProblemSets/tree/main/175-combine-two-tables) |
